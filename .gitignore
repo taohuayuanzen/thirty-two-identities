@@ -1,0 +1,9 @@
+# 忽略的文件夹
+docs/
+0-archive/
+.workbuddy/
+
+# 忽略的其它文件
+*.log
+.DS_Store
+Thumbs.db
